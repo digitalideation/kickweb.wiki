@@ -11,6 +11,7 @@ HTML und CSS – Inhalt, Struktur und Layout. Tags. Aufbau HTML Dokument. Farben
 # Fonts
 * [Fontstack Verbreitung Plattformen](https://www.cssfontstack.com/)
 * [Google Fonts](https://fonts.google.com/)
+* [Font Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/font)
 # Box Model
 * [Übersicht Box Model](https://www.w3schools.com/html/html_blocks.asp)
 
