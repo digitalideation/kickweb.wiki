@@ -1,0 +1,1 @@
+HSLU Digital Ideation, Kickweb, Dozentin: Hanna Züllig
