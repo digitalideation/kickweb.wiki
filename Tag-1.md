@@ -18,3 +18,5 @@ HTML und CSS – Inhalt, Struktur und Layout. Tags. Aufbau HTML Dokument. Farben
 ***
 ## Tutorial: 
 [HTML und CSS Grundlagen](https://www.linkedin.com/learning/webtechniken-lernen-2-css-grundlagen/css-zum-nachschlagen)
+***
+## Aufgaben: 
