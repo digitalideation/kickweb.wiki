@@ -1,5 +1,6 @@
 # kickweb_2021
 # Überblick Inhalte
+## work in progress!
 _Tag 1 (Block1 und Block2), 02.03.2021_ <br/>
 HTML und CSS. Prinzip von Inhalt, Struktur und Layout. Editoren und Dev Tools. Tags. Aufbau HTML Dokument. Farben. CSS-Selektoren. CSS Kaskade. CSS einbinden. Font Properties. Box Model. 
 
@@ -7,15 +8,31 @@ HTML und CSS. Prinzip von Inhalt, Struktur und Layout. Editoren und Dev Tools. T
 _Tag 2 (Block1 und Block2), 09.03.2021_ <br/>
 Thema Bilder und semantisches HTML.  
 Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  Semantisches HTML: ul, ol, table, tr, td, thead, tbody, tfoot, blockquote, cite
-time, header, footer, nav. Den normale flow verstehen.
+time, header, footer, nav. Den normale flow verstehen (Schreibrichtungen), block, inline, 
+Die Eigenschaft position (static, relative, absolute, fixed, sticky)
+relativ und absolute kombinieren, z-index, float und clear.
+
 
 ***
 _Tag 3 (Block1 und Block2), 16.03.2021_ <br/>
 Flexbox, flex-direction, flex-wrap, (main-axis and cross-axis), flex-grow, flex-shrink, flex-basis, flex-order, align items cross axis (stretch, flex-start, flex-end, center), justify-content main axis (flex-start, flex-end, center, space-around, space-between, space-evenly)
-nesting flex items. Flexible Layouts mit flex bauen ohne media queries.
+nesting flex items. Flexible Layouts mit flex bauen ohne media queries. Pseudo Klassen, Font Icons. 
 
+***
+_Tag 4 (Block1 und Block2), 23.03.2021_ <br/>
+Animationen, Zweck, Aufbau aus Easing, Duration und Properties
+Timing Functions: ease-in, ease-out, ease-in-out, linear, custom easing
+transitions
+2d transform, 3d transform
+keyframe animations
 
+***
+_Tag 5 (Block1 und Block2), 30.03.2021_ <br/>
+Responsivness, Meta-viewport, Media types, Media queries, Breakpoints, Responsive Images, Übung Responsive Navigation bauen (Hamburger) 
 
+***
+_Tag 6 (Block1), 06.04.2021_ <br/>
+Weitere Themen BEM, Pre- and Postprocessors, CSS Variablen, CSS Grid
 ***
 
 
