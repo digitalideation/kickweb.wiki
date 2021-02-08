@@ -35,7 +35,7 @@ Responsivness, Meta-viewport, Media types, Media queries, Breakpoints, Responsiv
 
 ***
 _Tag 6 (Block1), 06.04.2021_ <br/>
-Weitere Themen BEM, Pre- and Postprocessors, CSS Variablen, CSS Grid
+Weitere Themen (zu definieren): BEM, CSS Postprocessors, CSS Variablen, CSS Grid, ..
 <br/>
 **Abgabe Sprint 3 responsive**
 ***
