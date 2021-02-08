@@ -11,21 +11,22 @@ Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  Semantisch
 time, header, footer, nav. Den normale flow verstehen (Schreibrichtungen), block, inline, 
 Die Eigenschaft position (static, relative, absolute, fixed, sticky)
 relativ und absolute kombinieren, z-index, float und clear.
+<br/>
+**Abgabe Sprint 1 static** <br/>
 
 
 ***
-_Tag 3 (Block1 und Block2), 16.03.2021_ <br/>
-Flexbox, flex-direction, flex-wrap, (main-axis and cross-axis), flex-grow, flex-shrink, flex-basis, flex-order, align items cross axis (stretch, flex-start, flex-end, center), justify-content main axis (flex-start, flex-end, center, space-around, space-between, space-evenly)
-nesting flex items. Flexible Layouts mit flex bauen ohne media queries. Pseudo Klassen, Font Icons. <br/>
-**Abgabe Sprint 1 static**
-
-***
-_Tag 4 (Block1 und Block2), 23.03.2021_ <br/>
+_Tag 3 (Block1 und Block2), 23.03.2021_ <br/>
 Animationen: Easing, Duration und Properties
 Timing Functions: ease-in, ease-out, ease-in-out, linear, custom easing
 transitions
 2d transform, 3d transform
 keyframe animations
+
+***
+_Tag 4 (Block1 und Block2), 16.03.2021_ <br/>
+Flexbox, flex-direction, flex-wrap, (main-axis and cross-axis), flex-grow, flex-shrink, flex-basis, flex-order, align items cross axis (stretch, flex-start, flex-end, center), justify-content main axis (flex-start, flex-end, center, space-around, space-between, space-evenly)
+nesting flex items. Flexible Layouts mit flex bauen ohne media queries. Pseudo Klassen, Font Icons. 
 
 ***
 _Tag 5 (Block1 und Block2), 30.03.2021_ <br/>
