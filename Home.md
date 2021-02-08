@@ -1,4 +1,10 @@
 # kickweb_2021
+# Überblick Inhalte
+Tag 1 (Block1 und Block2), 02.03.2021 <br/>
+HTML und CSS. Prinzip von Inhalt, Struktur und Layout. Editoren und Dev Tools. Tags, Aufbau HTML Dokument, CSS-Selektoren, CSS Kaskade, CSS einbinden, Font Properties.
+
+***
+
 
 
 ![di logo](https://github.com/digitalideation/comppx_h2001/blob/master/docs/assets/images/di-logo-small.jpg?raw=true "di logo")
