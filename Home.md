@@ -27,15 +27,17 @@ keyframe animations
 _Tag 4 (Block1 und Block2), 16.03.2021_ <br/>
 Flexbox, flex-direction, flex-wrap, (main-axis and cross-axis), flex-grow, flex-shrink, flex-basis, flex-order, align items cross axis (stretch, flex-start, flex-end, center), justify-content main axis (flex-start, flex-end, center, space-around, space-between, space-evenly)
 nesting flex items. Flexible Layouts mit flex bauen ohne media queries. Pseudo Klassen, Font Icons. 
-
-***
-_Tag 5 (Block1 und Block2), 30.03.2021_ <br/>
-Responsivness, Meta-viewport, Media types, Media queries, Breakpoints, Responsive Images, Übung Responsive Navigation bauen (Hamburger) 
 <br/>
 **Abgabe Sprint 2 animiert**
 ***
+_Tag 5 (Block1 und Block2), 30.03.2021_ <br/>
+Responsivness, Meta-viewport, Media types, Media queries, Breakpoints, Responsive Images, Übung Responsive Navigation bauen (Hamburger) 
+
+***
 _Tag 6 (Block1), 06.04.2021_ <br/>
 Weitere Themen BEM, Pre- and Postprocessors, CSS Variablen, CSS Grid
+<br/>
+**Abgabe Sprint 3 responsive**
 ***
 
 
