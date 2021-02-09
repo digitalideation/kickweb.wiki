@@ -4,3 +4,10 @@ Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  Semantisch
 time, header, footer, nav. Den normale flow verstehen (Schreibrichtungen), block, inline, 
 Die Eigenschaft position (static, relative, absolute, fixed, sticky) in Bezug auf flow verstehen.
 relativ und absolute kombinieren.(z-index, float und clear).
+# Semantische Layout Elemente
+* [HTML5 Elemente im Überblick](https://developer.mozilla.org/de/docs/Web/HTML/HTML5/HTML5_element_list)
+# Tabellen
+* [Tutorial Tabelle](https://www.linkedin.com/learning/webtechniken-lernen-teil-1-html/tabellen-in-bereiche-unterteilen-mit-thead-tbody-und-tfoot-4)
+# Layout, der normale Flow, die Eigenschaft position
+* [Tutorial Flow, Kapitel 3](https://www.linkedin.com/learning/webtechniken-lernen-3-css-layout/drei-blockboxen-im-flow)
+# Aufgaben
