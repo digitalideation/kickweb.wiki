@@ -9,6 +9,8 @@ relativ und absolute kombinieren.(z-index, float und clear).
 * Physische und Logische Pixel
 # Semantische Layout Elemente
 * [HTML5 Elemente im Überblick](https://developer.mozilla.org/de/docs/Web/HTML/HTML5/HTML5_element_list)
+# Listen
+* [Tutorial Listen](https://www.linkedin.com/learning/webtechniken-lernen-teil-1-html/aufzahlungen-mit-dem-ul-element-wichtiges-stilmittel-zur-auflockerung-von-text-3)
 # Tabellen
 * [Tutorial Tabelle](https://www.linkedin.com/learning/webtechniken-lernen-teil-1-html/tabellen-in-bereiche-unterteilen-mit-thead-tbody-und-tfoot-4)
 # Layout, der normale Flow, die Eigenschaft position
