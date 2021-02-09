@@ -4,6 +4,9 @@ Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  Semantisch
 time, header, footer, nav. Den normale flow verstehen (Schreibrichtungen), block, inline, 
 Die Eigenschaft position (static, relative, absolute, fixed, sticky) in Bezug auf flow verstehen.
 relativ und absolute kombinieren.(z-index, float und clear).
+# Bilder
+* img Attribute src, alt, srcset
+* Physische und Logische Pixel
 # Semantische Layout Elemente
 * [HTML5 Elemente im Überblick](https://developer.mozilla.org/de/docs/Web/HTML/HTML5/HTML5_element_list)
 # Tabellen
