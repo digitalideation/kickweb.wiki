@@ -1,6 +1,6 @@
 # kickweb_2021
 # Überblick Inhalte
-Pro Veranstaltung werden die gezeigten Slides nach dem Unterricht auf Illias abgelegt werden. Zusätzlich findet ihr hier in gebündelter Form die Links, auf die im Kurs verwiesen werden.
+**Pro Veranstaltung werden die gezeigten Slides nach dem Unterricht auf Illias abgelegt werden. Zusätzlich findet ihr hier in gebündelter Form die Links, auf die im Kurs verwiesen werden.**
 
 ## work in progress!
 _Tag 1 (Block1 und Block2), 02.03.2021_ <br/>
