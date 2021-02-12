@@ -15,4 +15,9 @@ relativ und absolute kombinieren.(z-index, float und clear).
 * [Tutorial Tabelle](https://www.linkedin.com/learning/webtechniken-lernen-teil-1-html/tabellen-in-bereiche-unterteilen-mit-thead-tbody-und-tfoot-4)
 # Layout, der normale Flow, die Eigenschaft position
 * [Tutorial Flow, Kapitel 3](https://www.linkedin.com/learning/webtechniken-lernen-3-css-layout/drei-blockboxen-im-flow)
+# Fonts
+* [Free Fonts Google](https://fonts.google.com)
+* [Free Fonts] (https://www.fontsquirrel.com/fonts/list/hot_web)
+* [Fonts erkennen optisch](https://fontsinuse.com)
+* [Fonts erkennen API](https://www.fontsquirrel.com/matcherator)
 # Aufgaben
