@@ -4,15 +4,15 @@
 
 ## work in progress!
 [_Tag 1 (Block1 und Block2), 02.03.2021_](https://github.com/digitalideation/kickweb/wiki/Tag-1) <br/>
-HTML und CSS. Prinzip von Inhalt, Struktur und Layout. Editoren und Dev Tools. Tags. Aufbau HTML Dokument. Farben. CSS-Selektoren. CSS Kaskade. CSS einbinden. Font Properties. Masseinheiten. Box Model. 
+HTML und CSS. Prinzip von Inhalt, Struktur und Layout. Editoren und Dev Tools. Tags. Aufbau HTML Dokument. Farben. CSS-Selektoren. CSS Kaskade. CSS einbinden. Font Properties. Fonts einbinden über @font-face, Masseinheiten. Box Model. 
 
 ***
 [_Tag 2 (Block1 und Block2), 09.03.2021_](https://github.com/digitalideation/kickweb/wiki/Tag-2) <br/>
 Thema Bilder und semantisches HTML.  
-Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  Semantisches HTML: Listen, Tabellen, blockquote, cite
+Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  Semantisches HTML: z.Bsp. Listen, Tabellen, blockquote, cite
 time, header, footer, nav. Den normale flow verstehen (Schreibrichtungen), block, inline, 
 Die Eigenschaft position (static, relative, absolute, fixed, sticky) in Bezug auf flow verstehen.
-relativ und absolute kombinieren.(z-index, float und clear).
+relativ und absolute kombinieren. (z-index, float und clear).
 
 
 
