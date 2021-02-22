@@ -1,6 +1,6 @@
 # kickweb_2021
 # Überblick Inhalte
-**Pro Veranstaltung werden die Slides vor der Vorlesung auf Illias abgelegt sein. Zusätzlich findet ihr hier in gebündelter Form die Links, auf die im Kurs verwiesen werden.**
+**Pro Veranstaltung werden die Slides vor der Vorlesung auf [-> Illias](https://elearning.hslu.ch/ilias/ilias.php?ref_id=4764899&cmdClass=ilrepositorygui&cmdNode=zp&baseClass=ilRepositoryGUI) abgelegt sein. Zusätzlich findet ihr hier in gebündelter Form die Links, auf die im Kurs verwiesen werden.**
 
 ## work in progress!
 [_Tag 1 (Block1 und Block2), 02.03.2021_](https://github.com/digitalideation/kickweb/wiki/Tag-1) <br/>
