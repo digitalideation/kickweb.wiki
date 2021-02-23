@@ -21,4 +21,7 @@ relativ und absolute kombinieren.(z-index, float und clear).<br/>
 * [Free Fonts] (https://www.fontsquirrel.com/fonts/list/hot_web)
 * [Fonts erkennen optisch](https://fontsinuse.com)
 * [Fonts erkennen API](https://www.fontsquirrel.com/matcherator)
+# Git, Github Desktop
+* [Git installieren](https://sourceforge.net/projects/git-osx-installer/files/)
+* [Github Desktop installieren](https://desktop.github.com/)
 # Aufgaben
