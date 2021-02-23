@@ -3,7 +3,8 @@ Thema Bilder und semantisches HTML.
 Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  Semantisches HTML: Listen, Tabellen, blockquote, cite
 time, header, footer, nav. Den normale flow verstehen (Schreibrichtungen), block, inline, 
 Die Eigenschaft position (static, relative, absolute, fixed, sticky) in Bezug auf flow verstehen.
-relativ und absolute kombinieren.(z-index, float und clear).
+relativ und absolute kombinieren.(z-index, float und clear).<br/>
+**Pro Veranstaltung werden die Slides vor der Vorlesung auf [-> Illias](https://elearning.hslu.ch/ilias/ilias.php?ref_id=4764899&cmdClass=ilrepositorygui&cmdNode=zp&baseClass=ilRepositoryGUI) abgelegt sein. Zusätzlich findet ihr hier in gebündelter Form die Links, auf die im Kurs verwiesen werden.**
 # Bilder
 * img Attribute src, alt, srcset
 * Physische und Logische Pixel
