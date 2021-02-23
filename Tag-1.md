@@ -1,5 +1,5 @@
 # Inhalte im Überblick: 
-HTML und CSS – Inhalt, Struktur und Layout. Tags. Aufbau HTML Dokument. Farben. CSS-Selektoren. CSS Kaskade. CSS einbinden. Font Properties. Box Model.
+HTML und CSS – Inhalt, Struktur und Layout. Tags. Aufbau HTML Dokument. Farben. CSS-Selektoren. CSS Kaskade. CSS einbinden. Font Properties. Box Model.<br/>
 **Pro Veranstaltung werden die Slides vor der Vorlesung auf [-> Illias](https://elearning.hslu.ch/ilias/ilias.php?ref_id=4764899&cmdClass=ilrepositorygui&cmdNode=zp&baseClass=ilRepositoryGUI) abgelegt sein. Zusätzlich findet ihr hier in gebündelter Form die Links, auf die im Kurs verwiesen werden.**
 
 # Short history
