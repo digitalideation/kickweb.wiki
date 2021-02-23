@@ -33,7 +33,7 @@ nesting flex items. Flexible Layouts mit flex bauen ohne media queries. Pseudo K
 **Abgabe Sprint 2 animiert**
 ***
 _Tag 5 (Block1 und Block2), 30.03.2021_ <br/>
-Responsivness, Meta-viewport, Media types, Media queries, Breakpoints, Responsive Images, Übung Responsive Navigation bauen (Hamburger) 
+Responsivness, Meta-viewport, Media types, Media queries, Breakpoints, (Responsive Images), Mobile First, Desktop First, Content First!
 
 ***
 _Tag 6 (Block1), 06.04.2021_ <br/>
