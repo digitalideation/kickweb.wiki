@@ -12,6 +12,9 @@ HTML und CSS – Inhalt, Struktur und Layout. Tags. Aufbau HTML Dokument. Farben
 * [Fontstack Verbreitung Plattformen](https://www.cssfontstack.com/)
 * [Google Fonts](https://fonts.google.com/)
 * [Font Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/font)
+* [@font-face Hosting auf eigenem Server](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face)
+# Referenzieren, Ressourcen einbinden, Pfade
+* [Tutorial Referenzieren im HTML](https://wiki.selfhtml.org/wiki/HTML/Tutorials/Links/Referenzieren_in_HTML)
 # Box Model
 * [Übersicht Box Model](https://www.w3schools.com/html/html_blocks.asp)
 
@@ -20,3 +23,9 @@ HTML und CSS – Inhalt, Struktur und Layout. Tags. Aufbau HTML Dokument. Farben
 [HTML und CSS Grundlagen](https://www.linkedin.com/learning/webtechniken-lernen-2-css-grundlagen/css-zum-nachschlagen)
 ***
 ## Aufgaben: 
+* Repetition der Inhalte Folien 
+* Tutorials schauen: <br/>
+Kapitel 4 (ohne Ausblenden von Text):  https://www.linkedin.com/learning/webtechniken-lernen-2-css-grundlagen/das-box-modell-in-der-ubersicht  <br/>
+Kapitel 5 Stylesheets:  https://www.linkedin.com/learning/webtechniken-lernen-2-css-grundlagen/ein-zentrales-stylesheet-erleichtert-die-ubersicht 3.   <br/>
+* Eine Seite mit Steckbrief anlegen, etwas über mich, das Wenige wissen, Styling mit CSS  (allenfalls pushen auf Github)
+* Übung Findet mich das Glück, 3 Varianten, Styling mit CSS (allenfalls pushen auf Github) 5. 
