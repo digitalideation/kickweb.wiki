@@ -15,8 +15,9 @@ Die Eigenschaft position (static, relative, absolute, fixed, sticky) in Bezug au
 relativ und absolute kombinieren. (z-index, float und clear).
 
 
-# Animationen
+
 ***
+# Animationen
 _Tag 3 (Block1 und Block2), 16.03.2021_ <br/>
 Animationen: Easing, Duration und Properties
 Timing Functions: ease-in, ease-out, ease-in-out, linear, custom easing
