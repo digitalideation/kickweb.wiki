@@ -23,20 +23,21 @@ Timing Functions: ease-in, ease-out, ease-in-out, linear, custom easing
 transitions
 2d transform, 3d transform
 keyframe animations
-<br/>
-**Abgabe Sprint 1 static** <br/>
+
 ***
 # Layout 2 (fluide)
 _Tag 4 (Block1 und Block2), 23.03.2021_ <br/>
 Flexbox, flex-direction, flex-wrap, (main-axis and cross-axis), flex-grow, flex-shrink, flex-basis, flex-order, align items cross axis (stretch, flex-start, flex-end, center), justify-content main axis (flex-start, flex-end, center, space-around, space-between, space-evenly)
 nesting flex items. Flexible Layouts mit flex bauen ohne media queries. Pseudo Klassen, Font Icons. 
 <br/>
-**Abgabe Sprint 2 animiert**
+**Abgabe Sprint 1 static** <br/>
+
 ***
 # Responsive
 _Tag 5 (Block1 und Block2), 30.03.2021_ <br/>
 Responsivness, Meta-viewport, Media types, Media queries, Breakpoints, (Responsive Images), Mobile First, Desktop First, Content First!
-
+<br/>
+**Abgabe Sprint 2 animiert**
 ***
 _Tag 6 (Block1), 06.04.2021_ <br/>
 Weitere Themen (zu definieren): BEM, CSS Postprocessors, CSS Variablen, CSS Grid, ..
