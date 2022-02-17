@@ -23,7 +23,7 @@ Dritte Version (Überarbeitung Design), Animationen, Responsivness<br/>
 
 
 # Basics und Layout 1
-[_Tag 1, 21.02.2022]<br/>
+[_Tag 1, 21.02.2022_]<br/>
 HTML und CSS. Prinzip von Inhalt, Struktur und Layout. Editoren und Dev Tools. Tags. Aufbau HTML Dokument. Farben. CSS-Selektoren. CSS Kaskade. CSS einbinden. Font Properties. Fonts einbinden über @font-face, Masseinheiten. Box Model. <br/><br/>
 
 Aufgaben: Repetition https://www.w3schools.com/html/html_intro.asp bis https://www.w3schools.com/html/html_styles.asp <br/>
@@ -31,8 +31,14 @@ Eine neue Seite about.html anlegen und h1, h2, h3 etc. sowie p Tags anwenden. Di
 Song und Lyrics auswählen. 
 
 ***
-[_Tag 2, 22.02.2022]<br/>
-
+[_Tag 2, 22.02.2022_]<br/>
+CSS einbinden (Kaskade: Inline, Internal, External) https://www.w3schools.com/html/html_css.asp <br/>
+Masseinheiten, font-size https://developer.mozilla.org/de/docs/Web/CSS/font-size <br/>
+Verlinkung, a Tag https://www.w3schools.com/html/html_links.asp <br/>
+Verlinkung, File Paths, Adressierung, https://www.w3schools.com/html/html_filepaths.asp
+<br/><br/>
+Aufgaben: Repetition CSS Kaskade, Masseinheiten, File Paths <br/>
+Moodboard und Layoutentwurf Song
 
 [_Tag 2 (Block1 und Block2), 09.03.2021_](https://github.com/digitalideation/kickweb/wiki/Tag-2) <br/>
 Thema Bilder und semantisches HTML.  
