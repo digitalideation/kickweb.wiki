@@ -21,7 +21,8 @@ Schlussabgabe, 5.4. 15:30<br/>
 Dritte Version (Überarbeitung Design), Animationen, Responsivness<br/>
 <b>Auf der finalen Version sollen die beiden anderen Versionen über ein Menü verlinkt sein. </b>
 
-
+***
+# Programm
 # Basics und Layout 1
 [_Tag 1, 21.02.2022_]<br/>
 HTML und CSS. Prinzip von Inhalt, Struktur und Layout. Editoren und Dev Tools. Tags. Aufbau HTML Dokument. Farben. CSS-Selektoren. CSS Kaskade. CSS einbinden. Font Properties. Fonts einbinden über @font-face, Masseinheiten. Box Model. <br/><br/>
@@ -39,10 +40,13 @@ Verlinkung, File Paths, Adressierung, https://www.w3schools.com/html/html_filepa
 <br/><br/>
 Aufgaben: Repetition CSS Kaskade, Masseinheiten, File Paths <br/>
 Moodboard und Layoutentwurf Song
-
-[_Tag 2 (Block1 und Block2), 09.03.2021_](https://github.com/digitalideation/kickweb/wiki/Tag-2) <br/>
-Thema Bilder und semantisches HTML.  
-Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  Workflow Visual Studio Code, Git, Github. 
+***
+[_Tag 3, 28.2.2022_] <br/>
+Thema Bilder (Heba)) 
+Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  
+***
+[_Tag 4, 1.3.2022_] <br/>
+Workflow Visual Studio Code, Git, Github. 
 CSS Layout Part 1: Die Eigenschaft position (static, relative, absolute, fixed, sticky) in Bezug auf flow verstehen.
 relativ und absolute kombinieren. (z-index, float und clear).
 
@@ -50,33 +54,10 @@ relativ und absolute kombinieren. (z-index, float und clear).
 
 ***
 # Animationen
-_Tag 3 (Block1 und Block2), 16.03.2021_ <br/>
-Animationen: Easing, Duration und Properties
-Timing Functions: ease-in, ease-out, ease-in-out, linear, custom easing
-transitions
-2d transform, 3d transform
-keyframe animations
 
 ***
 # Layout 2 (fluide)
-_Tag 4 (Block1 und Block2), 23.03.2021_ <br/>
-Flexbox, flex-direction, flex-wrap, (main-axis and cross-axis), flex-grow, flex-shrink, flex-basis, flex-order, align items cross axis (stretch, flex-start, flex-end, center), justify-content main axis (flex-start, flex-end, center, space-around, space-between, space-evenly)
-nesting flex items. Flexible Layouts mit flex bauen ohne media queries. Pseudo Klassen, Font Icons. 
-<br/>
-**Abgabe Sprint 1 static** <br/>
 
-***
-# Responsive
-_Tag 5 (Block1 und Block2), 30.03.2021_ <br/>
-Responsivness, Meta-viewport, Media types, Media queries, Breakpoints, (Responsive Images), Mobile First, Desktop First, Content First!
-<br/>
-**Abgabe Sprint 2 animiert**
-***
-_Tag 6 (Block1), 06.04.2021_ <br/>
-Weitere Themen (zu definieren): BEM, CSS Postprocessors, CSS Variablen, CSS Grid, ..
-<br/>
-**Abgabe Sprint 3 responsive**
-***
 
 
 ![di logo](https://github.com/digitalideation/comppx_h2001/blob/master/docs/assets/images/di-logo-small.jpg?raw=true "di logo")
