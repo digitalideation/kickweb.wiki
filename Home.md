@@ -38,8 +38,14 @@ Masseinheiten, font-size https://developer.mozilla.org/de/docs/Web/CSS/font-size
 Verlinkung, a Tag https://www.w3schools.com/html/html_links.asp <br/>
 Verlinkung, File Paths, Adressierung, https://www.w3schools.com/html/html_filepaths.asp
 <br/><br/>
-Aufgaben: Repetition CSS Kaskade, Masseinheiten, File Paths <br/>
-Moodboard und Layoutentwurf Song
+Aufgaben: <br/>
+1. Definitive Wahl des Songs. Der Song und seine Lyrics sollen dich inspirieren und Lust machen, damit zu arbeiten.<br/>
+2. Auf Figma eine Sammlung von Typografischen Gestaltungen anlegen, die dich inspirieren. Typo Moodboard.     Das können Plakate sein, Screenshots von Websites, Buchcover, Trailer aus Filmen, etc.<br/>
+3. Repetition Inhalte Tag 1 und Tag 2
+4. Modboard und erste typografischen Skizzen mit deinen Lyrics auf Figma/Miro oder InDesign
+5. Erste Version Auszug der Lyrics in HTML stylen. Diese Version muss noch nicht die Umsetzung deiner Skizzen sein!   Zu diesem Zeitpunkt hast du die Kenntnisse wahrscheinlich noch gar nicht… es geht mehr um ein Probieren, was bereits jetzt möglich ist. Link auf den Figma Entwurf im HTML File einfügen.
+6. Auf Github abgeben bis 27.2. 18:00: https://github.com/digitalideation/kickweb/tree/main/RepoTmp
+
 ***
 [_Tag 3, 28.2.2022_] <br/>
 Thema Bilder (Heba)) 
