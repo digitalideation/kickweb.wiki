@@ -52,10 +52,12 @@ Thema Bilder (Heba))
 Bilder einbinden, Bildformate, Bilder optimieren, Ladezeit einsehen.  
 ***
 [_Tag 4, 1.3.2022_] <br/>
-Workflow Visual Studio Code, Git, Github. 
-CSS Layout Part 1: Die Eigenschaft position (static, relative, absolute, fixed, sticky) in Bezug auf flow verstehen.
-relativ und absolute kombinieren. (z-index, float und clear).
+Box Model, margin, padding, border, box-shadows, display property
+***
+[_Tag 5, 7.3.2022_] <br/>
 
+CSS Layout Part 1: Die Eigenschaft position (static, relative, absolute, fixed, sticky) in Bezug auf flow verstehen.
+relativ und absolute kombinieren. 
 
 
 ***
