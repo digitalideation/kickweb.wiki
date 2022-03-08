@@ -59,7 +59,15 @@ Box Model, margin, padding, border, box-shadows, display property
 CSS Layout Part 1: Die Eigenschaft position (static, relative, absolute, fixed, sticky) in Bezug auf flow verstehen.
 relativ und absolute kombinieren. 
 
+***
+[_Tag 6, 8.3.2022_] <br/>
 
+CSS Layout Part 1: CSS Transforms (2D)<br/>
+Workflow Git - Netlify<br/>
+Besprechungen Entwürfe
+
+*** 
+Montag, 14.3. 8:00 Abgabe Sprint 1, Push in euer eigenes Github Repo
 ***
 # Animationen
 
