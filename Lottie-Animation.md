@@ -1,5 +1,3 @@
-# Lottie Animation
-
 https://lottiefiles.com/  
 LottieFiles provides all the tools that you need to create, edit, test, and display Lottie animations. 
 A Lottie is a JSON-based animation file format that enables designers to ship animations on any platform as easily as shipping static assets. They are small files that work on any device and can scale up or down without pixelation. More about Lottie can be read [here](https://lottiefiles.com/what-is-lottie).
